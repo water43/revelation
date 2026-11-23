@@ -49,6 +49,21 @@ const figures = defineCollection({
     summary: z.string(),
     works: z.array(z.string()).default([]),
     essays: z.array(z.string()).default([]),
+    shelves: z
+      .array(
+        z.object({
+          title: z.string(),
+          note: z.string().optional(),
+          books: z.array(
+            z.object({
+              id: z.string(),
+              title: z.string(),
+              author: z.string(),
+            }),
+          ),
+        }),
+      )
+      .default([]),
     order: z.number().default(100),
   }),
 });

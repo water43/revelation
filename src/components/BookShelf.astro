@@ -1,0 +1,47 @@
+---
+interface Book {
+  id: string;
+  title: string;
+  author: string;
+}
+
+interface Shelf {
+  title: string;
+  note?: string;
+  books: Book[];
+}
+
+interface Props {
+  shelves: Shelf[];
+}
+
+const { shelves } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+{
+  shelves.map((shelf) => (
+    <section class="book-shelf">
+      <h3 class="book-shelf-title">{shelf.title}</h3>
+      {shelf.note && <p class="book-shelf-note">{shelf.note}</p>}
+      <ul class="book-shelf-grid">
+        {shelf.books.map((book) => (
+          <li class="book-card">
+            <div class="book-cover">
+              <img
+                src={`${base}covers/epic/${book.id}.jpg`}
+                alt={book.title}
+                width="200"
+                height="280"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <p class="book-title">{book.title}</p>
+            <p class="book-author">{book.author}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}

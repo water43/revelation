@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Portrait from '../../../components/Portrait.astro';
+import BookShelf from '../../../components/BookShelf.astro';
 import { t, type Locale } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
@@ -71,6 +72,7 @@ const { data } = entry;
       <div class="detail-body">
         <Content />
       </div>
+      {data.shelves.length > 0 && <BookShelf shelves={data.shelves} />}
       {
         data.works.length > 0 && (
           <section class="works">
