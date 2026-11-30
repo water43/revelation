@@ -1,4 +1,4 @@
----
+﻿---
 slug: kamen-rider-ryuki
 name: Kamen Rider Ryuki
 nameAlt: 假面骑士龙骑
@@ -21,6 +21,10 @@ order: 125
 
 The story frames Rider combat as a survival game in which only one wish can be granted. Multiple Riders seal pacts with Contract Monsters, fight inside the Mirror World, and vanish from reality if they lose. Protagonist Shinji Kido enters as Ryuki and tries to hold a no-kill, protect-first stance—then keeps colliding with the war’s own rules. Whether goodwill can stand inside a zero-sum game is the series’ hardest question.
 
-In the Heisei Rider lineage, *Ryuki* is often remembered as an early template for multi-Rider war and dark survival battles: card decks, Contract Monsters, and mirror duels echo through later seasons. Overseas, especially among tokusatsu audiences in Southeast Asia, Ryuki sits with Ichigo and Agito among familiar Heisei faces.
+## Design and contracts
 
-This gallery lists it as a complete *work-type* entry: directors and writers, a broadcast slot, and a rule-bound universe that can be retold—not only a transformation catchphrase.
+Beyond the shared kit—belts that hold card decks, and mounting slots across the suit—each Rider’s body takes on the look of its Contract Monster, continuing the franchise’s “enemy and hero share one origin” design. That makes *Ryuki* drift even farther from the classic Kamen Rider silhouette than the previous series, *Kamen Rider Agito*.
+
+Mirror Monsters live in the Mirror World and sometimes attack humans. With a Card Deck, a Rider can form a pact with a specific Mirror Monster and use its power. To keep that monster fed, the Rider must hunt humans or other Mirror Monsters and offer their life force. Fail, and the contractor is eaten instead. Eat, or be eaten. Those who become Riders inherit a fate they cannot leave: they must keep fighting. In battle they use Advent Cards to call the Contract Monster’s abilities.
+
+In the Heisei Rider lineage, *Ryuki* is often remembered as an early template for multi-Rider war and dark survival battles: decks, Contract Monsters, and mirror duels echo through later seasons. This gallery lists it as a complete *work-type* entry—crew, broadcast slot, and a rule-bound universe that can be retold—not only a transformation catchphrase.
